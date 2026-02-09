@@ -32,6 +32,9 @@ class ShoppingCart:
 
     def item_count(self) -> int:
         return 0
-    
+    def total(self) -> float:
+        return 0.0
+
+
     # TODO: Add methods as required by the tests
     # Remember: Only add a method when a test requires it!
