@@ -25,6 +25,10 @@ class ShoppingCart:
     
     def __init__(self):
         """Initialize an empty shopping cart."""
+        self._items = []
+    def is_empty(self) -> bool:
+        return len(self._items) == 0
+        """Initialize an empty shopping cart."""
         # TODO: Exercise 1 - Initialize the cart
         pass
     
