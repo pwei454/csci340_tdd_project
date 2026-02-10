@@ -34,7 +34,10 @@ class ShoppingCart:
         return len(self._items)
 
     def total(self) -> float:
-        return 0.0
+        total = 0.0
+        for item in self._items:
+            total += item.price
+        return round(total, 2)
     def add(self, product):
         self._items.append(product)
     def contains(self, product) -> bool:

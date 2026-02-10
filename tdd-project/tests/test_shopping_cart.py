@@ -97,7 +97,7 @@ class TestExercise2_AddingProducts:
 class TestExercise3_CalculatingTotal:
     """Time to calculate money!"""
     
-    @pytest.mark.skip(reason="Exercise 3.1")
+    
     def test_total_with_single_item(self):
         """Total should equal the price of a single item."""
         cart = ShoppingCart()
@@ -105,7 +105,7 @@ class TestExercise3_CalculatingTotal:
         cart.add(apple)
         assert cart.total() == 1.50
     
-    @pytest.mark.skip(reason="Exercise 3.2")
+    
     def test_total_with_multiple_items(self):
         """Total should be sum of all item prices."""
         cart = ShoppingCart()
@@ -114,7 +114,7 @@ class TestExercise3_CalculatingTotal:
         cart.add(Product("Orange", 2.00))
         assert cart.total() == 4.25
     
-    @pytest.mark.skip(reason="Exercise 3.3")
+    
     def test_total_rounds_to_two_decimal_places(self):
         """Total should be rounded to 2 decimal places (cents)."""
         cart = ShoppingCart()
