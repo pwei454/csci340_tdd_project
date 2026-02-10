@@ -37,6 +37,8 @@ class ShoppingCart:
         return 0.0
     def add(self, product):
         self._items.append(product)
+    def contains(self, product) -> bool:
+        return product in self._items
 
 
 
