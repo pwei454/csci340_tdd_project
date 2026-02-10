@@ -31,9 +31,13 @@ class ShoppingCart:
         return len(self._items) == 0
 
     def item_count(self) -> int:
-        return 0
+        return len(self._items)
+
     def total(self) -> float:
         return 0.0
+    def add(self, product):
+        self._items.append(product)
+
 
 
     # TODO: Add methods as required by the tests
