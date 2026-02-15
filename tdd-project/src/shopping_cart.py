@@ -43,9 +43,23 @@ class ShoppingCart:
              self._items.append(product)
     def contains(self, product) -> bool:
         return product in self._items
+    
     def get_quantity(self, product) -> int:
         return sum(1 for item in self._items if item == product)
-
+    
+    def clear(self):
+        self._items.clear()
+    
+    
+    def remove(self, product, quantity=1):
+        if product not in self._items:
+             raise ValueError("Product not in cart")
+    
+        for _ in range(quantity):
+            if product in self._items:
+                self._items.remove(product)
+            else:
+                 break
 
 
     # TODO: Add methods as required by the tests

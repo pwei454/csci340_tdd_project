@@ -182,7 +182,7 @@ class TestExercise4_Quantities:
 class TestExercise5_RemovingProducts:
     """Customers change their minds - let them remove items!"""
     
-    @pytest.mark.skip(reason="Exercise 5.1")
+    
     def test_remove_product_decreases_count(self):
         """Removing a product should decrease item count."""
         cart = ShoppingCart()
@@ -191,7 +191,7 @@ class TestExercise5_RemovingProducts:
         cart.remove(apple)
         assert cart.item_count() == 2
     
-    @pytest.mark.skip(reason="Exercise 5.2")
+    
     def test_remove_product_with_quantity(self):
         """Should be able to remove specific quantity."""
         cart = ShoppingCart()
@@ -200,7 +200,7 @@ class TestExercise5_RemovingProducts:
         cart.remove(apple, quantity=3)
         assert cart.item_count() == 2
     
-    @pytest.mark.skip(reason="Exercise 5.3")
+    
     def test_remove_all_of_product(self):
         """Removing all of a product should remove it completely."""
         cart = ShoppingCart()
@@ -210,7 +210,7 @@ class TestExercise5_RemovingProducts:
         assert cart.contains(apple) == False
         assert cart.item_count() == 0
     
-    @pytest.mark.skip(reason="Exercise 5.4")
+    
     def test_remove_more_than_available_removes_all(self):
         """Removing more than available should just remove all."""
         cart = ShoppingCart()
@@ -219,7 +219,7 @@ class TestExercise5_RemovingProducts:
         cart.remove(apple, quantity=10)
         assert cart.contains(apple) == False
     
-    @pytest.mark.skip(reason="Exercise 5.5")
+    
     def test_remove_product_not_in_cart_raises_error(self):
         """Trying to remove a product not in cart should raise ValueError."""
         cart = ShoppingCart()
@@ -228,7 +228,7 @@ class TestExercise5_RemovingProducts:
             cart.remove(apple)
         assert "not in cart" in str(exc_info.value).lower()
     
-    @pytest.mark.skip(reason="Exercise 5.6")
+    
     def test_clear_cart(self):
         """Should be able to clear all items from cart."""
         cart = ShoppingCart()
