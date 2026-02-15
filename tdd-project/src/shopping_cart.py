@@ -124,6 +124,26 @@ class ShoppingCart:
         discounted_total = subtotal * (1 - self._discount / 100)
         return round(discounted_total, 2)
 
+    def __str__(self) -> str:
+        if not self._items:
+           return "Shopping Cart is empty."
+
     
+        unique_products = []
+        for item in self._items:
+            if not any(item == p for p in unique_products):
+                unique_products.append(item)
+
+        lines = []
+        for product in unique_products:
+            qty = self.get_quantity(product)
+            lines.append(f"{product.name} x {qty} @ ${product.price:.2f}")
+
+        lines.append(f"Total: ${self.total():.2f}")
+
+        return "\n".join(lines)
+    
+    def __iter__(self):
+         return iter(self._items)
     # TODO: Add methods as required by the tests
     # Remember: Only add a method when a test requires it!

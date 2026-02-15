@@ -355,7 +355,7 @@ class TestExercise7_BulkDiscounts:
 class TestBonus_EdgeCases:
     """Extra credit! These test some tricky edge cases."""
     
-    @pytest.mark.skip(reason="Bonus 1")
+    
     def test_cart_summary_string(self):
         """Cart should provide a readable summary."""
         cart = ShoppingCart()
@@ -365,7 +365,7 @@ class TestBonus_EdgeCases:
         assert "Apple" in summary
         assert "Banana" in summary
     
-    @pytest.mark.skip(reason="Bonus 2")
+    
     def test_cart_is_iterable(self):
         """Should be able to iterate over cart items."""
         cart = ShoppingCart()
@@ -377,7 +377,7 @@ class TestBonus_EdgeCases:
         assert apple in products
         assert banana in products
     
-    @pytest.mark.skip(reason="Bonus 3")
+    
     def test_cart_with_free_products(self):
         """Cart should handle products with zero price."""
         cart = ShoppingCart()
