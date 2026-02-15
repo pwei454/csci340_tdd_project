@@ -26,6 +26,7 @@ class ShoppingCart:
     def __init__(self):
         """Initialize an empty shopping cart."""
         self._items = []
+        self._discount = 0
 
     def is_empty(self) -> bool:
         return len(self._items) == 0
@@ -37,7 +38,10 @@ class ShoppingCart:
         total = 0.0
         for item in self._items:
             total += item.price
-        return round(total, 2)
+        
+        discounted_total = total * (1 - self._discount / 100)
+        return round(discounted_total, 2)
+        
     def add(self, product, quantity=1):
         for _ in range(quantity):
              self._items.append(product)
@@ -60,6 +64,15 @@ class ShoppingCart:
                 self._items.remove(product)
             else:
                  break
+
+
+    def apply_discount(self, discount):
+        if discount < 0 or discount > 100:
+             raise ValueError("Discount must be between 0 and 100")
+        self._discount = discount
+
+    def remove_discount(self):
+        self._discount = 0
 
 
     # TODO: Add methods as required by the tests
