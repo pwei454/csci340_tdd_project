@@ -299,7 +299,7 @@ class TestExercise6_Discounts:
 class TestExercise7_BulkDiscounts:
     """Buy more, save more!"""
     
-    @pytest.mark.skip(reason="Exercise 7.1")
+    
     def test_bulk_discount_buy_2_get_1_free(self):
         """Buy 2 get 1 free: For every 3 items, 1 is free."""
         cart = ShoppingCart()
@@ -308,7 +308,7 @@ class TestExercise7_BulkDiscounts:
         cart.add(apple, quantity=3)
         assert cart.total() == 6.00
     
-    @pytest.mark.skip(reason="Exercise 7.2")
+    
     def test_bulk_discount_applies_multiple_times(self):
         """Bulk discount should apply as many times as possible."""
         cart = ShoppingCart()
@@ -317,7 +317,7 @@ class TestExercise7_BulkDiscounts:
         cart.add(apple, quantity=6)
         assert cart.total() == 12.00
     
-    @pytest.mark.skip(reason="Exercise 7.3")
+    
     def test_bulk_discount_partial_cycle(self):
         """Extra items beyond complete cycles should be full price."""
         cart = ShoppingCart()
@@ -326,7 +326,7 @@ class TestExercise7_BulkDiscounts:
         cart.add(apple, quantity=5)
         assert cart.total() == 12.00
     
-    @pytest.mark.skip(reason="Exercise 7.4")
+    
     def test_bulk_discount_combines_with_cart_discount(self):
         """Bulk discount should apply first, then cart-wide discount."""
         cart = ShoppingCart()
@@ -336,7 +336,7 @@ class TestExercise7_BulkDiscounts:
         cart.apply_discount(10)
         assert cart.total() == 18.00
     
-    @pytest.mark.skip(reason="Exercise 7.5")
+    
     def test_bulk_discount_only_applies_to_specified_product(self):
         """Bulk discount for one product shouldn't affect others."""
         cart = ShoppingCart()
