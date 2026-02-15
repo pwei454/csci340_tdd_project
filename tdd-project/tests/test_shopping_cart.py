@@ -130,7 +130,7 @@ class TestExercise3_CalculatingTotal:
 class TestExercise4_Quantities:
     """Real carts need to handle '3 apples' not just 'apple, apple, apple'"""
     
-    @pytest.mark.skip(reason="Exercise 4.1")
+    
     def test_add_product_with_quantity(self):
         """Should be able to add multiple of the same product at once."""
         cart = ShoppingCart()
@@ -138,7 +138,7 @@ class TestExercise4_Quantities:
         cart.add(apple, quantity=3)
         assert cart.item_count() == 3
     
-    @pytest.mark.skip(reason="Exercise 4.2")
+    
     def test_total_reflects_quantity(self):
         """Total should account for quantities."""
         cart = ShoppingCart()
@@ -146,7 +146,7 @@ class TestExercise4_Quantities:
         cart.add(apple, quantity=4)
         assert cart.total() == 6.00
     
-    @pytest.mark.skip(reason="Exercise 4.3")
+    
     def test_adding_same_product_increases_quantity(self):
         """Adding the same product twice should combine quantities."""
         cart = ShoppingCart()
@@ -156,7 +156,7 @@ class TestExercise4_Quantities:
         assert cart.item_count() == 5
         assert cart.total() == 7.50
     
-    @pytest.mark.skip(reason="Exercise 4.4")
+    
     def test_get_quantity_of_product(self):
         """Should be able to check quantity of a specific product."""
         cart = ShoppingCart()
@@ -167,7 +167,7 @@ class TestExercise4_Quantities:
         assert cart.get_quantity(apple) == 3
         assert cart.get_quantity(orange) == 2
     
-    @pytest.mark.skip(reason="Exercise 4.5")
+    
     def test_get_quantity_of_missing_product_returns_zero(self):
         """Getting quantity of product not in cart should return 0."""
         cart = ShoppingCart()
